@@ -1,5 +1,11 @@
 # /effects for Claude Code
 
+<p align="center">
+<img src="docs/demos/orbit.gif" width="220" alt="orbit">
+<img src="docs/demos/spotlight.gif" width="220" alt="spotlight">
+<img src="docs/demos/confetti-slam.gif" width="220" alt="confetti-slam">
+</p>
+
 **30 video effects for your talking-head clips, one line each.** Drop a video into Claude Code, type
 `/effects spotlight`, and get back a finished MP4 with the effect on it and your original sound.
 
@@ -14,18 +20,60 @@ Everything runs on your own computer. Nothing is uploaded.
 
 ## What's inside
 
-| | | |
-|---|---|---|
-| `glass-widgets` frosted panels float around you | `orbit` your clips circle your head | `spotlight` the room goes dark, you stay lit |
-| `todo` a checklist that ticks as you talk | `apple-toggles` iPhone switches flip on | `match-cut` fast page cuts, one word locked |
-| `backdrop-word` a giant word behind you | `comment-box` a comment types itself and posts | `confetti-slam` a word slams in with confetti |
-| `checklist` a task list ticks off under your chin | `countdown-flip` a 3, 2, 1 flip clock | `timeline` a film look with an edit timeline |
-| `messages` message pop-ups stack up | `swipe` a before-and-after slider | `tap` a Follow button flips to Following |
-| `scribble` marker doodles draw around you | `red-collage` black and white you, a giant red word | `liquid-glass-graph` a glass graph that climbs |
-| `locked-on` brackets lock onto your face | `headline-wall` your headlines pile up | `phone-fan` your reels fan out like phones |
-| `cover-star` you on a magazine cover | `profile-wall` your grid fills the wall | `carousel-spin` your clips spin around you in 3D |
-| `led-sign` a glowing LED sign types itself out | `fire-word` a giant word with a flame | `crayon-write` a word written in red crayon |
-| `reject-stamp` a big stamp slams down | `tier-list` a tier list, Claude lands in S | `knockout-text` your video shows through the letters |
+All 30 effects, rendered with this skill on the same clip (the bear is an AI-generated demo character):
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/glass-widgets.gif" width="240" alt="glass-widgets effect"><br><code>/effects glass-widgets</code><br><sub>frosted panels float around you</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/orbit.gif" width="240" alt="orbit effect"><br><code>/effects orbit</code><br><sub>your clips circle your head</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/spotlight.gif" width="240" alt="spotlight effect"><br><code>/effects spotlight</code><br><sub>the room goes dark, you stay lit</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/todo.gif" width="240" alt="todo effect"><br><code>/effects todo</code><br><sub>a checklist that ticks as you talk</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/apple-toggles.gif" width="240" alt="apple-toggles effect"><br><code>/effects apple-toggles</code><br><sub>iPhone switches flip on</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/match-cut.gif" width="240" alt="match-cut effect"><br><code>/effects match-cut</code><br><sub>fast page cuts, one word locked</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/backdrop-word.gif" width="240" alt="backdrop-word effect"><br><code>/effects backdrop-word</code><br><sub>a giant word behind you</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/comment-box.gif" width="240" alt="comment-box effect"><br><code>/effects comment-box</code><br><sub>a comment types itself and posts</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/confetti-slam.gif" width="240" alt="confetti-slam effect"><br><code>/effects confetti-slam</code><br><sub>a word slams in with confetti</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/checklist.gif" width="240" alt="checklist effect"><br><code>/effects checklist</code><br><sub>a task list ticks off under your chin</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/countdown-flip.gif" width="240" alt="countdown-flip effect"><br><code>/effects countdown-flip</code><br><sub>a 3, 2, 1 flip clock</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/timeline.gif" width="240" alt="timeline effect"><br><code>/effects timeline</code><br><sub>a film look with an edit timeline</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/messages.gif" width="240" alt="messages effect"><br><code>/effects messages</code><br><sub>message pop-ups stack up</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/swipe.gif" width="240" alt="swipe effect"><br><code>/effects swipe</code><br><sub>a before-and-after slider</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/tap.gif" width="240" alt="tap effect"><br><code>/effects tap</code><br><sub>a Follow button flips to Following</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/scribble.gif" width="240" alt="scribble effect"><br><code>/effects scribble</code><br><sub>marker doodles draw around you</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/red-collage.gif" width="240" alt="red-collage effect"><br><code>/effects red-collage</code><br><sub>black and white you, a giant red word</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/liquid-glass-graph.gif" width="240" alt="liquid-glass-graph effect"><br><code>/effects liquid-glass-graph</code><br><sub>a glass graph that climbs</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/locked-on.gif" width="240" alt="locked-on effect"><br><code>/effects locked-on</code><br><sub>brackets lock onto your face</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/headline-wall.gif" width="240" alt="headline-wall effect"><br><code>/effects headline-wall</code><br><sub>your headlines pile up</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/phone-fan.gif" width="240" alt="phone-fan effect"><br><code>/effects phone-fan</code><br><sub>your reels fan out like phones</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/cover-star.gif" width="240" alt="cover-star effect"><br><code>/effects cover-star</code><br><sub>you on a magazine cover</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/profile-wall.gif" width="240" alt="profile-wall effect"><br><code>/effects profile-wall</code><br><sub>your grid fills the wall</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/carousel-spin.gif" width="240" alt="carousel-spin effect"><br><code>/effects carousel-spin</code><br><sub>your clips spin around you in 3D</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/led-sign.gif" width="240" alt="led-sign effect"><br><code>/effects led-sign</code><br><sub>a glowing LED sign types itself out</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/fire-word.gif" width="240" alt="fire-word effect"><br><code>/effects fire-word</code><br><sub>a giant word with a flame</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/crayon-write.gif" width="240" alt="crayon-write effect"><br><code>/effects crayon-write</code><br><sub>a word written in red crayon</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="docs/demos/reject-stamp.gif" width="240" alt="reject-stamp effect"><br><code>/effects reject-stamp</code><br><sub>a big stamp slams down</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/tier-list.gif" width="240" alt="tier-list effect"><br><code>/effects tier-list</code><br><sub>a tier list, Claude lands in S</sub></td>
+<td align="center" valign="top" width="33%"><img src="docs/demos/knockout-text.gif" width="240" alt="knockout-text effect"><br><code>/effects knockout-text</code><br><sub>your video shows through the letters</sub></td>
+</tr>
+</table>
 
 Every effect, with all its options: [references/codes.md](references/codes.md).
 
