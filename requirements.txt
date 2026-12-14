@@ -1,0 +1,5 @@
+# tested with these versions; newer releases in the same major line should work
+numpy>=2.0,<3
+opencv-python>=4.9,<6
+pillow>=10.1,<14
+mediapipe>=0.10.14,<2

@@ -1,0 +1,19 @@
+# private Python environment and downloaded models (setup.py recreates both)
+.venv/
+models/*.tflite
+models/*.part
+
+# per-clip tracking cache
+.effects-cache/
+
+# Python
+__pycache__/
+*.pyc
+
+# render outputs and check frames
+*.mp4
+*.mov
+*.part.mp4
+*_effects.json
+check*.png
+*_check*.png

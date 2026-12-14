@@ -1,0 +1,7 @@
+{
+  "effects": [
+    {"fx": "spotlight", "start": 0.5, "end": 3.0, "text": "CODES"},
+    {"fx": "confetti-slam", "start": 3.0, "end": 5.5, "text": "FREE"},
+    {"fx": "todo", "start": 5.5, "end": 10.0, "title": "Today", "text": "Film it|Type one line|Post it", "ticks": "6.5|8.0|9.5"}
+  ]
+}
