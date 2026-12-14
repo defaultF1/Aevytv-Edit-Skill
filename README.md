@@ -154,24 +154,6 @@ Plan files, the `face` and `width` keys, and how `ticks` work are explained at t
 - **Very small people.** If you're tiny in the frame, tracking may miss you; Claude can pin your head with
   `"face"` in the plan.
 
-## Credits
-
-Built from scratch for this repo. The idea of one-line video effects for Claude Code was popularised by these
-creators and their free packs. Go and follow them:
-
-- [@vibha.in.progress](https://instagram.com/vibha.in.progress): [claude-video-effects](https://github.com/Vibha-Ramprakash/claude-video-effects)
-- [maverickmaltin/claude-effects-skill](https://github.com/maverickmaltin/claude-effects-skill)
-- [cloneaisystem-cell/claude-video-effects](https://github.com/cloneaisystem-cell/claude-video-effects)
-- [Dryxio/effects-skill](https://github.com/Dryxio/effects-skill)
-- [maridurmanova/claude-video-effects](https://github.com/maridurmanova/claude-video-effects)
-
-No code from those projects is included here.
-
-Powered by [MediaPipe](https://ai.google.dev/edge/mediapipe) (Apache 2.0), [OpenCV](https://opencv.org),
-[Pillow](https://python-pillow.org), [NumPy](https://numpy.org) and [ffmpeg](https://ffmpeg.org). Fonts: Anton,
-Archivo Black, Inter, Instrument Serif, Playfair Display, Space Mono, DotGothic16 (SIL OFL 1.1) and Permanent
-Marker (Apache 2.0); licences in [fonts/](fonts/).
-
 ## Licence
 
 Free to use, including for client and brand videos, and free to share. Not for resale or repackaging into paid
